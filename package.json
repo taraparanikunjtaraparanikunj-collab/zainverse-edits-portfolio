@@ -1,0 +1,21 @@
+{
+  "name": "zainverse-edits-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Premium brutalist video editor portfolio with a full admin dashboard, running on Cloudflare Workers, D1 and R2.",
+  "scripts": {
+    "dev": "wrangler dev --port 8787 --ip 0.0.0.0",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 execute zainverse-edits-local --local --file=./schema.sql",
+    "og": "node scripts/build-art.mjs",
+    "build:media": "node scripts/build-media.mjs",
+    "check": "node --check src/worker.js && node --check public/app.js && node --check public/admin.js && node --check public/admin-extra.js && node --check scripts/build-art.mjs && node --check scripts/build-media.mjs",
+    "art": "node scripts/build-art.mjs"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "ffmpeg-static": "^5.2.0",
+    "wrangler": "^4.0.0"
+  }
+}

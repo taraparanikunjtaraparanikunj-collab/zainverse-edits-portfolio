@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-font="poster">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#11100D">
+  <!--OG_META-->
+  <title>Video Editor Portfolio</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to selected work</a>
+
+  <div id="intro" class="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-top"><span class="mono">ZAINVERSE EDITS / TIMELINE 01</span><span class="mono intro-tc">00:00:00:00</span></div>
+      <div class="intro-word" id="intro-word">ZV</div>
+      <div class="intro-tracks" aria-hidden="true">
+        <span class="intro-track t1"></span><span class="intro-track t2"></span><span class="intro-track t3"></span>
+        <i class="intro-playhead"></i>
+      </div>
+      <div class="intro-foot"><span class="mono">V1 · CUT / SOUND / MOTION</span><span class="mono">32 SEC REEL</span></div>
+    </div>
+  </div>
+
+  <div id="app" aria-live="polite">
+    <div class="boot" id="boot">
+      <div class="boot-mark">ZV</div>
+      <p class="mono">LOADING THE CUT…</p>
+    </div>
+  </div>
+
+  <div id="admin-root" hidden></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript">This portfolio needs JavaScript to show the work and the contact form. Please enable it, or email the editor directly.</div>
+  </noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
